@@ -1,0 +1,10 @@
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+h3 {
+    color: green;
+}
